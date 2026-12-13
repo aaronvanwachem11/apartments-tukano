@@ -1,6 +1,6 @@
 /* Apartments Tukano — small enhancements. The site works without this file. */
 (function () {
-  var WHATSAPP = '529831542010';
+  var WHATSAPP = '529992411501';
   var es = document.documentElement.lang === 'es';
 
   /* Dates: no past check-in, check-out after check-in */
