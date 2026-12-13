@@ -49,7 +49,7 @@ Plain HTML site for tukanomahahual.com. English at `/`, Spanish at `/es/`. No bu
 - Upload the photos in `assets/img/`.
 - Ask every guest for a Google review. Reviews are the biggest factor for the map results.
 
-**Same details everywhere.** Use exactly the same name, address and phone on the website, Google, Airbnb, Booking.com and anywhere else: Apartments Tukano, Calle Huauchinango esq. Calle Barracuda, 77976 Mahahual, Q.R., +52 983 154 2010, tukano@nym.hush.com.
+**Same details everywhere.** Use exactly the same name, address and phone on the website, Google, Airbnb, Booking.com and anywhere else: Apartments Tukano, Calle Huauchinango esq. Calle Barracuda, 77976 Mahahual, Q.R., +52 999 241 1501, tukano@nym.hush.com.
 
 **Name misuse.** Expedia lists the hotel across the street as "Apartments Tukano By 40 Cañones". Report it to Expedia so searches for your name reach you.
 
@@ -63,7 +63,7 @@ Plain HTML site for tukanomahahual.com. English at `/`, Spanish at `/es/`. No bu
 - **Floors and views.** The apartment pages describe which floor each type is on, the stairs, and which floors have a partial ocean view. Suite numbers are deliberately not shown.
 - **Season dates.** The open and closed months are on the four apartment pages and the two long-stay pages. Update them each year.
 - **Apartment counts and guest rules.** The counts (2 two-bedroom, 6 three-bedroom) and the extra-guest wording are in the apartment cards and the "How many people" question on both homepages. Keep them the same as Lodgify, which charges the extra-guest fee for children too.
-- **WhatsApp number.** Search for `529831542010` and `+52 983 154 2010` across all files and replace both.
+- **WhatsApp number.** Search for `529992411501` and `+52 999 241 1501` across all files and replace both.
 - **Email.** Search for `tukano@nym.hush.com` across all files.
 - **Styles or script.** After changing `site.css` or `site.js`, raise the number in `?v=4` (to `?v=5`, and so on) wherever the file is linked in every `.html` file. Otherwise returning visitors keep the old file for up to a week.
 - **Photos.** Replace a file in `assets/img/` with a new one of the same name and shape. Netlify updates it within a week for returning visitors, and immediately for new ones.
